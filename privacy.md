@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective date:** June 5, 2026
-**Last updated:** November 26, 2026
+**Last updated:** December 1, 2026
 
 This Privacy Policy explains how Yannick Ormen ("we," "us," or "CoupleGoals") collects, uses, and protects information when you use the CoupleGoals mobile application (the "App") or open an invite link on couplegoals.ch.
 
@@ -206,4 +206,4 @@ We aim to respond within 30 days.
 
 ---
 
-*This Privacy Policy was last updated on November 24, 2026. A version-controlled history is available at https://github.com/menor22/couplegoals-legal. French version of this policy: https://couplegoals.ch/fr/privacy*
+*This Privacy Policy was last updated on December 1, 2026. A version-controlled history is available at https://github.com/menor22/couplegoals-legal. French version of this policy: https://couplegoals.ch/fr/privacy*
